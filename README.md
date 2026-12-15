@@ -20,9 +20,9 @@ Welcome to my GitHub! My name is Frank and this is where I showcase most of my w
 - Helm: A native App Store Connect client for macOS and iOS
 
 ### 💡 Goals for 2027
-- Launch Between Voices
-- Ship meaningful updates to myESO across iPhone, iPad, and Mac
-- Continue growing Serious App Company and its indie app portfolio
+- Ship Between Voices
+- Launch major features for Helm
+- Launch major features for PocketShelf
 
 ### 🌴 Fun facts
 - Heavy metal is my taste of music
