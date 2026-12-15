@@ -13,15 +13,17 @@ Welcome to my GitHub! My name is Frank and this is where I showcase most of my w
 ### 👩‍💻 I'm working on
 - the NS International app from Nationale Spoorwegen
 - myESO: Elder Scrolls Online Companion app
+- Between Voices: an interactive storytelling app exploring schizophrenia and reducing stigma
+- Love Timelines: a shared timeline app for couples
 - AltoThought: an iOS app for cognitive behavioral therapy
 - Scrum Pokert: A Scrum Poker App
 - PocketShelf: A Reading Tracker app
 - Helm: A native App Store Connect client for macOS and iOS
 
-### 💡 Goals for 2026
-- Help organize the next edition of ARCtic Conference
-- Shipping major features for PocketShelf and Helm
-- Being able to have a whole indie day per week
+### 💡 Goals for 2027
+- Launch Between Voices
+- Ship meaningful updates to myESO across iPhone, iPad, and Mac
+- Continue growing Serious App Company and its indie app portfolio
 
 ### 🌴 Fun facts
 - Heavy metal is my taste of music
