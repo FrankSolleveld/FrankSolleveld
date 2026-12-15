@@ -14,7 +14,6 @@ Welcome to my GitHub! My name is Frank and this is where I showcase most of my w
 - the NS International app from Nationale Spoorwegen
 - myESO: Elder Scrolls Online Companion app
 - Between Voices: an interactive storytelling app exploring schizophrenia and reducing stigma
-- Love Timelines: a shared timeline app for couples
 - AltoThought: an iOS app for cognitive behavioral therapy
 - Scrum Pokert: A Scrum Poker App
 - PocketShelf: A Reading Tracker app
